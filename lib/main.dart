@@ -85,7 +85,7 @@ class _CalculatorScreenState extends State<CalculatorScreen> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text("Christian Currie's Calculator"), // <-- your name here
+        title: const Text("Christian Currie's Calculator"),
         centerTitle: true,
       ),
       body: Column(
@@ -139,10 +139,15 @@ class _CalculatorScreenState extends State<CalculatorScreen> {
                 Row(
                   children: [
                     _buildButton("0"),
+                    _buildButton("%"), // Modulo button
                     _buildButton("C", color: Colors.red),
+                    _buildButton("+"),
+                  ],
+                ),
+                Row(
+                  children: [
                     _buildButton("=",
                         color: Colors.green, textColor: Colors.white),
-                    _buildButton("+"),
                   ],
                 ),
               ],
